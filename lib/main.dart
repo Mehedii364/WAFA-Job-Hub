@@ -436,7 +436,7 @@ class _HomePageState extends State<HomePage> {
             'Enter your education and age to see matching posts')),
         const SizedBox(height: 12),
         DropdownButtonFormField<String>(
-          initialValue: myEdu,
+          value: myEdu,
           decoration: InputDecoration(
               labelText: t('শিক্ষাগত যোগ্যতা', 'Education'),
               border: const OutlineInputBorder()),
